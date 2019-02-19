@@ -2,6 +2,7 @@
 
 | Version | Content |
 | ------ | ------ |
+| 1.0.9 | Fix post method error about "content-type" |
 | 1.0.6 | Repair the document |
 | 1.0.5 | 1. Use gulp to compile the code <br>2. Compile files that can be read through the script tag |
 | 1.0.3 | This is a redundant version ^_^ |
